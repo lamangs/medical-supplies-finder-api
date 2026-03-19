@@ -1,2 +1,2 @@
 # medical-supplies-finder-api
-Java Spring Boot API for searching pharmacy inventory by city and keyword 
+A Spring Boot REST API for searching pharmacy inventory by city and keyword.
