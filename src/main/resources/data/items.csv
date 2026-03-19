@@ -1,0 +1,4 @@
+itemId,storeId,name,price,quantity
+1,1,Bandage,15,10
+2,1,Painkiller,30,0
+3,2,Thermometer,120,5
